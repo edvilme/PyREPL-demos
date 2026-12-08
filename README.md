@@ -13,4 +13,4 @@ Planned demos for customizing the PyREPL using `PYTHONSTARTUP`:
 9. **Error assist**: Use `sys.excepthook` and a local LLM to explain exceptions and suggest fixes.
 10. **Fortune-teller robot**: Connect a local LLM and an Arduino to `statement_submitted_hook` to predict the result of submitted code.
 
-The proposed `statement_submitted_hook` was still under review when the talk outline was written.
+The proposed [`statement_submitted_hook`](https://github.com/python/cpython/pull/157241) was still under review when the talk outline was written.
